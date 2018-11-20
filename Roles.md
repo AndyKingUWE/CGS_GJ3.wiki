@@ -1,5 +1,5 @@
 **Leo Bagnucki** - Project Management, Physics Programming <br>
-**Elliott Smith** - VR Integration & controls  <br>
+**Elliott Smith** - Project Management, VR Integration & controls  <br>
 **Charlie Saunders** - Procedural Level Generation <br>
 **Nshan Petrosyan** - Procedural Level Generation <br>
 **Wei Wang** - Audio Sourcing <br>
