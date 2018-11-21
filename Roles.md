@@ -3,5 +3,5 @@
 **Charlie Saunders** - Procedural Level Generation <br>
 **Nshan Petrosyan** - Procedural Level Generation <br>
 **Wei Wang** - Audio Sourcing <br>
-**Matthew Churchyard** - World Content Sorucing & Implementation <br>
-**Adam Szlamp** - World Content Sorucing & Implementation <br>
+**Matthew Churchyard** - World Content Sourcing & Implementation <br>
+**Adam Szlamp** - World Content Sourcing & Implementation <br>
